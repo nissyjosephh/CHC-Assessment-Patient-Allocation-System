@@ -1,0 +1,139 @@
+[
+  {
+    "id": "PRV-001",
+    "name": "Apollo Care Flintshire",
+    "type": "domiciliary",
+    "region": "wales",
+    "postcode": "CH8 7GR",
+    "address": "Greenfield Business Centre, Holywell, Flintshire",
+    "regulatory_body": "CIW",
+    "regulatory_rating": "CIW Good",
+    "capacity_status": "available",
+    "specialisms": [
+      "personal_care",
+      "dementia",
+      "end_of_life",
+      "palliative",
+      "respite",
+      "complex_medication",
+      "moving_handling",
+      "nutrition_support"
+    ],
+    "contact": "07982 831259",
+    "notes": "CIW-regulated domiciliary provider serving Flintshire and Deeside. Primary research source for this system design. Referrals accepted from BCUHB and Flintshire County Council."
+  },
+  {
+    "id": "PRV-002",
+    "name": "Solihull Community Care Services",
+    "type": "domiciliary",
+    "region": "west_midlands",
+    "postcode": "B91 3TX",
+    "address": "16 Station Road, Solihull, B91 3TX",
+    "regulatory_body": "CQC",
+    "regulatory_rating": "Good",
+    "capacity_status": "available",
+    "specialisms": [
+      "personal_care",
+      "dementia",
+      "complex_medication",
+      "moving_handling",
+      "nutrition_support",
+      "dysphagia",
+      "tissue_viability",
+      "respite"
+    ],
+    "contact": "0121 704 2100",
+    "notes": "Well-established domiciliary care agency covering Solihull, Birmingham South and surrounding areas. Accepts CHC and self-funded referrals."
+  },
+  {
+    "id": "PRV-003",
+    "name": "Midland Complex Care",
+    "type": "domiciliary",
+    "region": "west_midlands",
+    "postcode": "B15 2TT",
+    "address": "45 Edgbaston Road, Birmingham, B15 2TT",
+    "regulatory_body": "CQC",
+    "regulatory_rating": "Outstanding",
+    "capacity_status": "limited",
+    "specialisms": [
+      "respiratory",
+      "ventilator",
+      "complex_clinical",
+      "neurological",
+      "peg_feeding",
+      "tissue_viability",
+      "complex_medication",
+      "tracheostomy",
+      "syringe_driver"
+    ],
+    "contact": "0121 456 7890",
+    "notes": "Specialist complex clinical care provider. CQC Outstanding. Currently at limited capacity — confirm availability before allocating."
+  },
+  {
+    "id": "PRV-004",
+    "name": "Brindleyplace Nursing Home",
+    "type": "nursing",
+    "region": "west_midlands",
+    "postcode": "B1 2JB",
+    "address": "12 Brindleyplace, Birmingham, B1 2JB",
+    "regulatory_body": "CQC",
+    "regulatory_rating": "Good",
+    "capacity_status": "available",
+    "specialisms": [
+      "dementia",
+      "neurological",
+      "moving_handling",
+      "complex_medication",
+      "nutrition_support",
+      "tissue_viability",
+      "respite",
+      "end_of_life",
+      "peg_feeding"
+    ],
+    "contact": "0121 643 9000",
+    "notes": "Residential nursing home with specialist dementia wing. Accepts CHC-funded nursing placements. 52 registered beds."
+  },
+  {
+    "id": "PRV-005",
+    "name": "Moseley Mental Health Support",
+    "type": "domiciliary",
+    "region": "west_midlands",
+    "postcode": "B13 8PH",
+    "address": "22 Wake Green Road, Moseley, Birmingham, B13 8PH",
+    "regulatory_body": "CQC",
+    "regulatory_rating": "Good",
+    "capacity_status": "available",
+    "specialisms": [
+      "mental_health",
+      "behaviour_support",
+      "complex_medication",
+      "personal_care",
+      "psychological_support",
+      "moving_handling"
+    ],
+    "contact": "0121 449 3300",
+    "notes": "Specialist mental health domiciliary provider. Section 117 aftercare approved. Experienced in challenging behaviour management and DoLS/LPS situations."
+  },
+  {
+    "id": "PRV-006",
+    "name": "West Midlands Palliative Care",
+    "type": "domiciliary",
+    "region": "west_midlands",
+    "postcode": "B90 4ND",
+    "address": "8 Highlands Road, Solihull, B90 4ND",
+    "regulatory_body": "CQC",
+    "regulatory_rating": "Outstanding",
+    "capacity_status": "full",
+    "specialisms": [
+      "palliative",
+      "end_of_life",
+      "complex_medication",
+      "syringe_driver",
+      "nutrition_support",
+      "respiratory",
+      "complex_clinical"
+    ],
+    "contact": "0121 711 5500",
+    "notes": "Specialist end-of-life and palliative care. CQC Outstanding. Currently at full capacity — not available for new placements."
+  }
+]
